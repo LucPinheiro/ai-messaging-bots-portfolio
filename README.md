@@ -2,14 +2,7 @@
 
 Colección progresiva de **bots de mensajería y agentes conversacionales impulsados por Inteligencia Artificial**, desarrollados con **Python (FastAPI)** e integrados con plataformas de chat (**WhatsApp, Telegram, Discord, Web**), sistemas empresariales (**Odoo ERP**) y hardware IoT (**ESP32**).
 
-![Python](https://shields.io)
-![FastAPI](https://shields.io)
-![WhatsApp API](https://shields.io)
-![Telegram Bot](https://shields.io)
-![Odoo](https://shields.io)
-![ESP32](https://shields.io)
-![PostgreSQL](https://shields.io)
-![Docker](https://shields.io)
+**Tech Stack:** `Python` · `FastAPI` · `WhatsApp Cloud API` · `Telegram Bot` · `Odoo ERP` · `ESP32 IoT` · `PostgreSQL` · `Docker`
 
 
 ---
